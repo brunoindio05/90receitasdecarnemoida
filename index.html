@@ -1005,7 +1005,7 @@ src="https://www.facebook.com/tr?id=4099292383704412&ev=PageView&noscript=1"
 </script>
 
 <script>
-document.querySelectorAll('.btn').forEach(function(btn){
+document.querySelectorAll('a[href*="ggcheckout.app"]').forEach(function(btn){
   btn.addEventListener('click', function(){
     if (typeof fbq === 'function') {
       fbq('track', 'InitiateCheckout');
